@@ -101,7 +101,7 @@ const hospitalData = [
     { name: "Hospital Permai", 
         id: "PER-PERMAI", sheetsUrl: "https://script.google.com/macros/s/AKfycbxUfZwgjlTEHMHjOkKV7U0FCk3_4Z4FYVewrCkkfO6c50rF3xg3Seg1fxvWvbwu2Zi3Xw/exec" },
     { name: "Hospital Pasir Gudang", 
-        id: "PGD-PASIR-GUDANG", sheetsUrl: "" },
+        id: "PGD-PASIR-GUDANG", sheetsUrl: "https://script.google.com/macros/s/AKfycbwbfX7uEBSOqFf2AlHdMbwE0ZJqZ9qC90_a9cfIjHSS7Vk0RCKvPcUNtusB6rQBjlK2/exec" },
      { name: "Hospital Pantai", 
         id: "PAN-Pantai", sheetsUrl: "" },
     // Tambah hospital di sini dengan ID dan URL mereka
